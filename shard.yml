@@ -1,0 +1,10 @@
+name: ara3682
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Hiking & Backpacking Bearing & Waypoint Calculator — works bearings for backpacking days from your own north/east offsets: distance, true and magnetic bearing, pace count (ARA 3682, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3682:
+    main: src/main.cr
