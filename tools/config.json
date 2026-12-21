@@ -1,0 +1,33 @@
+{
+ "n": 3682,
+ "name": "Hiking & Backpacking Bearing & Waypoint Calculator",
+ "function": "works bearings for backpacking days from your own north/east offsets: distance, true and magnetic bearing, pace count",
+ "palette": "#d97706",
+ "layout": "split",
+ "port": 36820,
+ "defaults": [
+  17.6,
+  13.2,
+  12.0,
+  0.75
+ ],
+ "result": [
+  22.0,
+  36.87,
+  24.87,
+  29333.33
+ ],
+ "inputs": [
+  "North offset (km)",
+  "East offset (km)",
+  "Magnetic declination (deg, east +)",
+  "Pace length (m)"
+ ],
+ "outputs": [
+  "Straight-line distance (km)",
+  "True bearing (deg)",
+  "Magnetic bearing (deg)",
+  "Paces to walk it"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 14 H58 V62 L96 78 V100 H34Z\" fill=\"#d97706\"/><path d=\"M28 100 H102\" stroke=\"#d97706\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
